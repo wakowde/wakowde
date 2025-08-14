@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RBRM IT Solutions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="header-left">
+      <img class="header-img" src="itsolution.jpg" alt="RBRM Logo">
+      <a class="logo" href="#hero">RBRM IT<span>Solutions</span></a>
+    </div>
+    <nav class="nav">
+      <a href="#features">Services</a>
+      <a href="#gallery">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="mobile-menu-btn" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="mobile-nav">
+      <a href="#features">Services</a>
+      <a href="#gallery">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Make delightful things. Fast.</h1>
+        <p>An emerging I.T solutions provider committed to helping businesses optimize their technology infrastructure, improve security, and enhance operational efficiency through innovative digital solutions.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#gallery">Explore Products</a>
+          <a class="btn ghost" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="card mockup">
+          <div class="swatch-row">
+            <div class="swatch sw1"></div>
+            <div class="swatch sw2"></div>
+            <div class="swatch sw3"></div>
+            <div class="swatch sw4"></div>
+          </div>
+          <div class="mockup-content">
+            <h3>IT Solutions</h3>
+            <p>Technology that works</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="container">
+      <h2 class="section-title">What we build</h2>
+      <p class="lede">Building trust through reliable IT solutions for fast deployment and exceptional user experiences.</p>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <h2 class="section-title">Our Products</h2>
+      <p class="lede">Comprehensive IT solutions for all your technology needs</p>
+      
+<!-- UPS -->
+<div class="product-card ups-card" tabindex="0">
+  <div class="product-image ups-bg">
+    <div class="product-icon">🔋</div>
+  </div>
+  <div class="product-content">
+    <h3 class="product-title">UPS (Uninterruptible Power Supply)</h3>
+    <p class="product-description">
+      Provide backup power and protect devices during power outages.
+    </p>
+    <div class="brand-logos" aria-hidden="true">
+      <img src="apc.jpg" alt="UPS Brand 1">
+      <img src="eaton.png" alt="UPS Brand 2">
+      <img src="vertiv.png" alt="UPS Brand 3">
+      <img src="kebos.jpg" alt="UPS Brand 4">
+    </div>
+  </div>
+</div>
+
+<!-- Laptops -->
+<div class="product-card laptops-card" tabindex="0">
+  <div class="product-image laptops-bg">
+    <div class="product-icon">📹</div>
+  </div>
+  <div class="product-content">
+    <h3 class="product-title">CCTVs</h3>
+    <p class="product-description">
+      Portable computers for work, entertainment, and everyday use.
+    </p>
+    <div class="brand-logos" aria-hidden="true">
+      <img src="tapo.png" alt="Laptop Brand 1">
+      <img src="dlink.png" alt="Laptop Brand 2">
+      <img src="hikvison.jpg" alt="Laptop Brand 3">
+      <img src="bosch.png" alt="Laptop Brand 4">
+    </div>
+  </div>
+</div>
+
+<!-- Cellphones -->
+<div class="product-card cellphones-card" tabindex="0">
+  <div class="product-image cellphones-bg">
+    <div class="product-icon">📱</div>
+  </div>
+  <div class="product-content">
+    <h3 class="product-title">Cellphones</h3>
+    <p class="product-description">
+      Portable devices for communication, apps, and multimedia.
+    </p>
+    <div class="brand-logos" aria-hidden="true">
+      <img src="samsung.jpg" alt="Cellphone Brand 1">
+      <img src="xiaomi.png" alt="Cellphone Brand 2">
+      <img src="lenovo.png" alt="Cellphone Brand 3">
+      <img src="asus.png" alt="Cellphone Brand 4">
+    </div>
+  </div>
+</div>
+
+<!-- Computers -->
+<div class="product-card computers-card" tabindex="0">
+  <div class="product-image computers-bg">
+    <div class="product-icon">🖥️</div>
+  </div>
+  <div class="product-content">
+    <h3 class="product-title">Computers</h3>
+    <p class="product-description">
+      Desktop systems for high performance and productivity.
+    </p>
+    <div class="brand-logos" aria-hidden="true">
+      <img src="acerrr.png" alt="Computer Brand 1">
+      <img src="hp.png" alt="Computer Brand 2">
+      <img src="dell.png" alt="Computer Brand 3">
+    </div>
+  </div>
+</div>
+
+  </section>
+<section id="contact" class="contact">
+  <div class="container">
+    <h2 class="section-title">Say hello</h2>
+    <p class="lede">Have a project? Tell us about it — we love to help.</p>
+    <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="_replyto" placeholder="Email" required>
+      <textarea name="message" placeholder="Short message" rows="4" required></textarea>
+      <div class="form-row">
+        <button class="btn primary" type="submit">Send message</button>
+        <button class="btn ghost" type="reset">Reset</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> RBRM IT SOLUTIONS — Built with care.</p>
+    <div class="social">
+      <a href="#">TikTok</a>
+      <a href="#">Facebook</a>
+      <a href="#">Gmail</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
